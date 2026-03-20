@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop TON — Галерея</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .gallery-page-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .gp-item {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1.5px solid var(--pink-border);
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+
+    .gp-item:hover {
+      transform: scale(1.02);
+      box-shadow: 0 10px 28px rgba(224, 123, 136, 0.2);
+    }
+
+    .gp-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gp-item.tall {
+      grid-row: span 2;
+    }
+
+    .gp-item.short { height: 220px; }
+    .gp-item.tall  { height: 458px; }
+
+    @media (max-width: 768px) {
+      .gallery-page-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .gp-item.tall {
+        grid-row: span 1;
+        height: 220px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .gallery-page-grid {
+        grid-template-columns: 1fr;
+      }
+      .gp-item.tall, .gp-item.short {
+        height: 240px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">TON</div>
+      <ul class="nav-links">
+        <li><a href="reviews.html">Відгуки</a></li>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="menu.html">Меню</a></li>
+        <li><a href="gallery.html" class="active">Галерея</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <h1>Галерея</h1>
+      <p>Наш магазин та продукція</p>
+    </div>
+
+    <section class="gallery-page" style="padding: 40px 60px 60px;">
+      <div class="gallery-page-grid">
+
+        <div class="gp-item short">
+          <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=600&q=80" alt="Магазин">
+        </div>
+        <div class="gp-item tall">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&q=80" alt="Косметика">
+        </div>
+        <div class="gp-item short">
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600&q=80" alt="Продукція">
+        </div>
+
+        <div class="gp-item short">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=80" alt="Make-up">
+        </div>
+        <div class="gp-item short">
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80" alt="Нігті">
+        </div>
+
+        <div class="gp-item short">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80" alt="Волосся">
+        </div>
+        <div class="gp-item tall">
+          <img src="https://images.unsplash.com/photo-1583241475880-083f84372725?w=600&q=80" alt="Помада">
+        </div>
+        <div class="gp-item short">
+          <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=600&q=80" alt="Засоби">
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-logo">TON</div>
+    <p class="footer-text">© 2025 Shop TON. Усі права захищені.</p>
+  </footer>
+
+</body>
+</html>
